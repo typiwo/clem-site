@@ -7,7 +7,7 @@ permalink: /privacy/
 # Privacy Policy
 
 **Effective date:** August 22, 2026
-**Last updated:** November 18, 2026
+**Last updated:** December 14, 2026
 
 This Privacy Policy explains how Clem ("**Clem**," "**we**," "**us**," or "**our**") collects, uses, shares, and protects information when you use the Clem mobile app (the "**Service**"). By using Clem, you agree to this Policy.
 
@@ -32,7 +32,7 @@ We intentionally collect as little data as possible. The information we collect 
 - Your watch list: ingredients and nutrition rules you choose to track (for example "sesame", or "sodium over 460 mg per serving"). Your watch list is private to your account.
 
 **About you (optional)**
-- During onboarding, and later in Settings, you can choose to tell us your age range, gender, who you shop for, how often you grocery shop, and where you usually shop. Every question has a "Prefer not to say" option and you can skip or clear these answers at any time in **Settings → About you**. We use these answers only in aggregate to understand who uses Clem and to improve the product. They are never used for advertising, never shared with advertisers, and never sent to the AI that analyzes your food.
+- During onboarding or from a card on the Home screen, and later in Settings, you can choose to tell us your age range, gender, who you shop for, how often you grocery shop, and where you usually shop. Every question has a "Prefer not to say" option and you can skip or clear these answers at any time in **Settings → About you**. We use these answers only in aggregate to understand who uses Clem and to improve the product. They are never used for advertising, never shared with advertisers, and never sent to the AI that analyzes your food.
 
 **How you found Clem and research interviews (optional)** — During onboarding we ask how you heard about Clem (for example TikTok, a creator, a friend) and, optionally, a creator or referral code. You can also opt in to a short research conversation with our team; if you do, we keep your opt-in and the email address on your account so we can reach you. You can withdraw by contacting us or deleting your account. None of this is sent to the AI or used for advertising.
 
