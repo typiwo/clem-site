@@ -7,7 +7,7 @@ permalink: /terms/
 # Terms of Service
 
 **Effective date:** June 25, 2026
-**Last updated:** November 10, 2026
+**Last updated:** December 16, 2026
 
 These Terms of Service (the "**Terms**") govern your use of the Clem mobile application and related services (together, the "**Service**"), operated by **Clemapp, Inc.**, a Delaware corporation with its principal place of business in Texas ("**Clem**," "**we**," "**us**," or "**our**").
 
@@ -61,8 +61,8 @@ You can delete your account at any time from inside the app at **Settings → De
 Clem offers optional auto-renewing subscriptions ("**Clem Pro**") that unlock additional features: unlimited scanning and every healthier-swap suggestion.
 
 **Plans and prices:**
-- **Clem Pro Monthly** — $4.99 USD / month, auto-renewing monthly
-- **Clem Pro Annual** — $29.99 USD / year, auto-renewing annually
+- **Clem Pro Monthly** — $5.99 USD / month, auto-renewing monthly
+- **Clem Pro Annual** — $59.99 USD / year, auto-renewing annually
 
 Prices shown in the app may vary based on your country or Apple's local pricing tiers. We may also offer promotional pricing from time to time (for example, a discounted annual plan); the price displayed at purchase is the price you will be charged.
 
