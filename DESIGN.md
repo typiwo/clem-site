@@ -55,8 +55,8 @@ Home · Feed · **Scan** (elevated center button) · Search · Shelf
 | Tier | Price | What you get |
 |---|---|---|
 | **Free** | $0 | **10 scans per week**, unlimited product search, every analysis feature — full score, report card, personalized verdict, ingredients, additives, alerts |
-| **Clem Pro — Monthly** | **$4.99 / mo** | Unlimited scans, every alternative + browse |
-| **Clem Pro — Annual** | **$29.99 / yr** | Same, **with a 7-day free trial** (annual only) |
+| **Clem Pro — Monthly** | **$5.99 / mo** | Unlimited scans, every alternative + browse |
+| **Clem Pro — Annual** | **$59.99 / yr** | Same, **with a 7-day free trial** (annual only) |
 
 The two Pro bullets are locked and must be quoted as-is:
 1. Unlimited scans, every week
