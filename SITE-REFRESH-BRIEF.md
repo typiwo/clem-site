@@ -34,15 +34,15 @@
 
 1. **Pricing section.** Free: 10 scans a week, unlimited product search, every analysis feature. Pro: $5.99/mo or $59.99/yr with a **7-day free trial on annual**. Use the two locked Pro bullets in `DESIGN.md` §1 verbatim. Make it explicit that personalized scoring is free — that is the differentiator, and it is not behind the paywall.
 
-2. **The trust claim, stated plainly:** *the score is computed by a deterministic formula, not by AI.* AI reads the label and writes the editorial take. Every competitor is a black box; this is Clem's strongest and most defensible line, and the site never makes it.
+2. **The trust claim, stated plainly:** *the score is computed by a deterministic formula, not by AI.* AI only reads the label. Every competitor is a black box; this is Clem's strongest and most defensible line, and the site never makes it.
 
-3. **What a scan actually returns** — 0–100 score and letter-grade report card, personal green/yellow/red verdict from your profile, ingredient breakdown in plain language, additives by safety tier, seed-oil and ultra-processing detection, nutrition facts, real healthier alternatives, and Clem's Take. See `DESIGN.md` §1.
+3. **What a scan actually returns** — 0–100 score and letter-grade report card, personal green/yellow/red verdict from your profile, ingredient breakdown in plain language, additives by safety tier, seed-oil and ultra-processing detection, nutrition facts, and real healthier alternatives. See `DESIGN.md` §1.
 
 4. **The 0–100 score bands** (75/50/25) rendered as an actual visual using the score-sticker recipe in `DESIGN.md` §5. This teaches the core mechanic in one glance and shows off the best-looking object in the product.
 
 5. **Real social proof:** 5.0★ from 17 ratings on the App Store. Small and true beats big and invented.
 
-6. **Required disclaimer in the footer, verbatim:** "Scores are computed by code, not AI. Clem's Take is AI-generated and may be inaccurate. Not medical or nutrition advice."
+6. **Required disclaimer in the footer, verbatim:** "Scores are computed by code, not AI. Not medical or nutrition advice."
 
 7. **Meta and SEO.** The page currently has **zero** Open Graph or Twitter tags, no favicon, no structured data. Add OG + Twitter card tags, a favicon, and `SoftwareApplication` JSON-LD (name, operatingSystem iOS, category, offers, aggregateRating 5.0/17).
 

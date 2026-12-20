@@ -32,7 +32,7 @@ The design system it should express: **editorial print, not SaaS landing page.**
 
 - Scale is **0–100**, bands at **75 / 50 / 25**.
 - The score is **computed by a deterministic formula, not by AI** — this is the single most important trust claim on the site and it must be stated plainly.
-- AI (Google Gemini) reads the label and writes the editorial verdict ("Clem's Take"). It does not produce the number.
+- AI (Google Gemini) reads the label. It does not produce the number.
 - The score is universal and objective. The **verdict** (green / yellow / red) is what's personalized to your diet, allergens, and avoidances.
 
 | Range | Label | Message |
@@ -44,7 +44,7 @@ The design system it should express: **editorial print, not SaaS landing page.**
 
 ### What a scan returns
 
-0–100 score with letter-grade report card · personal green/yellow/red verdict from your profile · ingredient breakdown with concerns highlighted in plain language · additives flagged by safety tier · seed-oil and ultra-processing detection · full nutrition facts per serving · healthier alternatives that are real products from the database · **Clem's Take**, an editorial paragraph written for your profile.
+0–100 score with letter-grade report card · personal green/yellow/red verdict from your profile · ingredient breakdown with concerns highlighted in plain language · additives flagged by safety tier · seed-oil and ultra-processing detection · full nutrition facts per serving · healthier alternatives that are real products from the database.
 
 ### App structure — 5 tabs
 
@@ -68,7 +68,7 @@ Personalized scoring and search are **free** and never listed as Pro features (s
 
 Reproduce this verbatim in the footer:
 
-> Scores are computed by code, not AI. Clem's Take is AI-generated and may be inaccurate. Not medical or nutrition advice.
+> Scores are computed by code, not AI. Not medical or nutrition advice.
 
 ### Privacy claims (true, safe to state)
 
@@ -249,9 +249,6 @@ An ink rim, a bone ring, a colored disc, tilted 13°, with the hard offset shado
 ### Chip
 Solid fill, `11px` radius, no border. `good` = grass fill / bone text. `warn` = mustard fill / **ink** text. `alert` = orange fill / bone text. Type: DM Sans 800, 9px, 1px tracking, uppercase.
 
-### Pull quote — "Clem's Take"
-Bone ground, **4px orange left border**, no other borders, no shadow. Orange uppercase eyebrow label `— CLEM'S TAKE`, then a bold non-italic leading phrase followed by italic Fraunces continuation.
-
 ### Section header
 Fraunces title (last word italic-orange) → orange eyebrow beneath it → `1px` hair rule → content.
 
@@ -288,4 +285,4 @@ Avoid: guilt framing, fear appeals about ingredients, "toxic"/"clean"/"chemical-
 4. **No near-black ground** (#0F1410). Dark sections are `--grass-deep` #1E4D3A.
 5. **No off-palette hexes.** Every color comes from §2.
 6. **No emoji as icons.** The app uses Phosphor throughout; on web use inline SVG in that line-icon style.
-7. **Never claim AI computes the score.** Code computes the score; AI writes the take.
+7. **Never claim AI computes the score.** Code computes the score; AI only reads the label.
